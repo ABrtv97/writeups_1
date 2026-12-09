@@ -1,13 +1,12 @@
-xml
-<rule id="100001" level="12">
-<if_matched_group>authentication_failed</if_matched_group>
-<same_user/>
-<frequency>5</frequency>
-<timeframe>600</timeframe>
-<description>Distributed brute force: multiple sources targeting same user</description>
-<group>brute_force,distributed_attack,</group>
-<mitre>
-<id>T1110</id>
-<id>T1110.001</id>
-</mitre>
+<rule id="200001" level="12">
+  <if_matched_group>authentication_failed</if_matched_group>
+  <same_user/>
+  <frequency>5</frequency>
+  <timeframe>600</timeframe>
+  <description>Custom correlation rule for brute-force attack 1 - distributed brute force, same user, multiple sources</description>
+  <group>brute_force,distributed_attack,</group>
+  <mitre>
+    <id>T1110</id>
+    <id>T1110.001</id>
+  </mitre>
 </rule>
